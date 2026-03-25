@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* prose typography override for report sections */
+.prose table {
+  @apply w-full text-sm border-collapse;
+}
+.prose th {
+  @apply bg-gray-50 font-semibold text-left px-3 py-2 border border-gray-200;
+}
+.prose td {
+  @apply px-3 py-2 border border-gray-100;
+}
